@@ -1,0 +1,3 @@
+Welcome to the nextjs_SkillRing wiki!
+
+https://miro.com/welcomeonboard/V2k1WE1ZbVBkRkJ6OWl0VU5hOVRBMFNXcXcxY3R5YkJWY2dnWElVT1lhaFZiTkxlUk1MaVJ6cVVZb1FrOUZ2T3wzNDU4NzY0NTI1MTExMTgzNjQ3?share_link_id=503136728225
